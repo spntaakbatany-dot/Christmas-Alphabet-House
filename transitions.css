@@ -1,0 +1,8 @@
+.lesson-screen.active {
+  animation: room-enter .65s cubic-bezier(.2,.85,.28,1);
+}
+
+@keyframes room-enter {
+  from { transform: scale(.28); filter: brightness(.35); }
+  to { transform: scale(1); filter: brightness(1); }
+}
